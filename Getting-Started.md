@@ -15,4 +15,16 @@
 
 # Setting up the Environment
 
+- **Load Environment Variables:**
+   - Install [python-dotenv](https://pypi.org/project/python-dotenv/) if you haven't already:
+     ```bash
+     pip install python-dotenv
+     ```
+   - In your Python script, load the environment variables at the very start:
+     ```python
+     from dotenv import load_dotenv
+     load_dotenv()
+     api_key = os.getenv("API_KEY")
+     ```
+
 # Installing Dependencies
