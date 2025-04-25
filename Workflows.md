@@ -230,20 +230,6 @@ This workflow retrieves papers based on keywords, summarizes their content using
 
 - **Purpose**: Synthesize key insights across all paper summaries into a cohesive overview.
 - **Process**:
-  - Install OpenAI library and set API key:
-    ```python
-    !pip install openai
-    os.environ["OPENAI_API_KEY"] = ""
-    ```
-  - Initialize OpenAI client:
-    ```python
-    import openai
-    from openai import OpenAI
-    from dotenv import load_dotenv
-
-    load_dotenv()
-    client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-    ```
   - Define a function to generate the meta-summary:
     ```python
     def generate_meta_summary_from_summaries(summaries: List[Dict]) -> str:
