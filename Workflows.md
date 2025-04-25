@@ -18,9 +18,7 @@ Each workflow is broken down into detailed steps, including the original code sn
     import os
     os.environ["API_KEY"] = ""  # Endoc API key
     os.environ["OPENAI_API_KEY"] = ""  # OpenAI API key
-    os.environ["STAGING_GRAPHQL_URL"] = "https://se-staging.ee.ethz.ch/graphql"
-    api_key = os.getenv("API_KEY")
-    print(api_key)  # Outputs: rWgGs85JTPSnXRFp7S3+9hQ2tERhNPenEPzMkcHxMxg=
+    api_key = os.getenv("API_KEY") 
     ```
 
 - **Google Drive**:
@@ -29,9 +27,7 @@ Each workflow is broken down into detailed steps, including the original code sn
     ```python
     from google.colab import drive
     drive.mount('/content/drive')
-    # Output: Drive already mounted at /content/drive
     %cd /content/drive/My Drive/sdk_check/
-    # Output: /content/drive/My Drive/sdk_check/
     ```
 
 ### Dependencies
@@ -69,16 +65,15 @@ Each workflow is broken down into detailed steps, including the original code sn
   ```python
   from dotenv import load_dotenv
   import endoc
-  from endoc import EndocClient
+  from endoc import EndocClient, register_service
   import json
-  from endoc import register_service
   ```
 
 ---
 
 ## Workflow 1: Summarization and Keyword Extraction
 
-This workflow retrieves papers based on keywords, summarizes their content using the MemSum algorithm, extracts key phrases, generates a meta-summary with GPT-4o, and exports results in multiple formats for analysis or sharing.
+This workflow retrieves papers based on keywords, summarizes their content using the MemSum algorithm ([Gu et al., 2022](https://arxiv.org/abs/2107.08929)), extracts key phrases, generates a meta-summary with GPT-4o, and exports results in multiple formats for analysis or sharing.
 
 ### Step 1: Search for Papers Based on Keywords
 
