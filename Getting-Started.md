@@ -12,6 +12,10 @@
      ```
      API_KEY=your_api_key_here
      ```
+   - If you want to use gpt-4o for summary generation, add your openai API key to the file using the following format:
+     ```
+     OPENAI_API_KEY=your_api_key_here
+     ```
 
 # Setting up the Environment
 
@@ -28,3 +32,21 @@
      ```
 
 # Installing Dependencies
+
+!pip install endoc 
+!pip install pydantic 
+!pip install openai
+
+# Import all Packages 
+
+import endoc
+from endoc import EndocClient, register_service
+
+import openai
+from openai import OpenAI
+
+import json 
+from typing import List, Dict
+from datetime import datetime 
+
+
