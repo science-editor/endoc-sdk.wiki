@@ -31,17 +31,15 @@
      import os 
      api_key = os.getenv("API_KEY")
      ```
-
-# Installing Dependencies
+- **Install All Dependencies:**
 
    ```bash
    pip install endoc 
    pip install pydantic 
    pip install openai
    ```
+- **Import All Packages:**
 
-# Import all Packages 
- 
 ```python
 import endoc
 from endoc import EndocClient, register_service
