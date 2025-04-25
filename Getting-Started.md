@@ -34,7 +34,7 @@
 
 # Installing Dependencies
 
-   ```
+   ```bash
    pip install endoc 
    pip install pydantic 
    pip install openai
@@ -42,7 +42,7 @@
 
 # Import all Packages 
  
-```
+```python
 import endoc
 from endoc import EndocClient, register_service
 
