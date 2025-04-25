@@ -40,15 +40,23 @@
    ```
 - **Import All Packages:**
 
-```python
-import endoc
-from endoc import EndocClient, register_service
+   ```python
+   import endoc
+   from endoc import EndocClient, register_service
 
-import openai
-from openai import OpenAI
+   import openai
+   from openai import OpenAI
 
-import json 
-from typing import List, Dict
-from datetime import datetime 
-```
+  import json 
+  from typing import List, Dict
+  from datetime import datetime 
+  ```
+- **Set Up API Clients:**
+  
+  ```python
+  client_openai = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+  client = EndocClient(api_key)
+  ```
+  
+  
 
