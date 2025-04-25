@@ -177,15 +177,7 @@ This workflow retrieves papers based on keywords, summarizes their content using
       updated_summaries = add_key_phrases_to_summaries(summaries)
       ```
   - **Option 2: NLTK** (used in final output):
-    - Install and download NLTK resources:
-      ```python
-      !pip install nltk
-      nltk.download('punkt')
-      nltk.download('averaged_perceptron_tagger')
-      nltk.download('stopwords')
-      nltk.download('punkt_tab')
-      nltk.download('averaged_perceptron_tagger_eng')
-      ```
+
     - Define a function to extract noun phrases using a grammar rule (`NP: {<JJ>*<NN.*>+}`):
       ```python
       import nltk
