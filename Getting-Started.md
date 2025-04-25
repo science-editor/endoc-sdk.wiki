@@ -41,7 +41,8 @@
    ```
 
 # Import all Packages 
-
+ 
+```
 import endoc
 from endoc import EndocClient, register_service
 
@@ -51,5 +52,5 @@ from openai import OpenAI
 import json 
 from typing import List, Dict
 from datetime import datetime 
-
+```
 
