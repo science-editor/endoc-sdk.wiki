@@ -28,14 +28,17 @@
      ```python
      from dotenv import load_dotenv
      load_dotenv()
+     import os 
      api_key = os.getenv("API_KEY")
      ```
 
 # Installing Dependencies
 
-!pip install endoc 
-!pip install pydantic 
-!pip install openai
+   ```
+   pip install endoc 
+   pip install pydantic 
+   pip install openai
+   ```
 
 # Import all Packages 
 
